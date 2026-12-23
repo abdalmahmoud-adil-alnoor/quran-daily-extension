@@ -28,3 +28,7 @@ The preview image is a rendered illustration using sample data, not a screenshot
 ## Skills
 
 Chrome Extension Development, Browser Extensions, Web Development, UI Design.
+
+## Portfolio
+
+Project page: [Quran Daily Chrome Extension by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/quran-daily-extension/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/quran-daily-extension/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
